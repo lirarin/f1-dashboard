@@ -1,0 +1,41 @@
+# ── FastF1 cache (2+ GB, never commit) ──
+ff1_cache/
+
+# ── Data collection script (not needed for the dashboard) ──
+prepare_data.py
+
+# ── Data collection artifacts (runtime only) ──
+data/_progress.json
+data/_weather_progress.json
+data/ti/
+
+# ── Parquet files are intentionally committed (small, needed for deploy) ──
+# data/*.parquet  <-- NOT ignored
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environments ──
+f1-env/
+.venv/
+venv/
+env/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── Editor ──
+.vscode/
+.idea/
+*.swp
+
+# ── Claude ──
+CLAUDE.md
+.claude/
